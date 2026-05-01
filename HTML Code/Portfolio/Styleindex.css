@@ -1,0 +1,216 @@
+/* Reset */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #D5E7B5;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Header */
+h1 {
+    font-family: Cambria, Georgia, serif;
+    color: #6E1A37;
+    background-color: #b0d476;
+    text-align: center;
+    padding: 15px;
+    margin: 0;
+}
+
+h3 {
+    font-family: 'Gill Sans', Calibri, sans-serif;
+}
+
+h4 {
+    font-family: 'Lucida Sans', Verdana, sans-serif;
+}
+
+p {
+    font-size: 16px;
+}
+
+/* Header spacing */
+header {
+    padding: 10px;
+}
+
+/* Main Section */
+main {
+    background-color: #72BAA9;
+    padding: 30px 0;
+}
+
+/* Layout */
+.info {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+/* Cards */
+.card {
+    border: 2px dashed #AE2448;
+    padding: 25px;
+    text-align: center;
+    margin: 15px;
+    width: 200px;
+    border-radius: 15px;
+    background-color: #ffffff;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.card:hover {
+    transform: scale(1.1);
+    background-color: #e3be60;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Icons */
+.card i {
+    font-size: 50px;
+    color: #6E1A37;
+    margin-bottom: 10px;
+}
+
+/* Card text */
+.card h3 {
+    margin-top: 10px;
+    color: #AE2448;
+}
+
+/* Links */
+.card a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Footer */
+footer {
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Footer links */
+footer a {
+    color: #00adb5;
+    text-decoration: none;
+    margin: 5px;
+}
+
+footer a:hover {
+    color: #e3be60;
+}
+
+/* Footer icons */
+footer i {
+    margin-right: 6px;
+}
+
+/* Social box */
+.Foot {
+    border: 2px dashed #AE2448;
+    border-radius: 10px;
+    padding: 10px;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .info {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 80%;
+    }
+}
+/* Page container */
+.page {
+    padding: 30px;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* Headings */
+.page h1 {
+    text-align: center;
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 2px solid #AE2448;
+}
+
+th {
+    background-color: #AE2448;
+    color: #e3be60;
+}
+
+td, th {
+    padding: 10px;
+    text-align: center;
+}
+
+/* Lists */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    background: #fff;
+    margin: 8px 0;
+    padding: 10px;
+    border-left: 5px solid #AE2448;
+}
+
+/* Form styling */
+form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #AE2448;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #6E1A37;
+}
+
+/* Section cards */
+.section {
+    background: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+/* Icons */
+.icon {
+    margin-right: 10px;
+    color: #AE2448;
+}
