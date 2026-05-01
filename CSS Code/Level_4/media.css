@@ -1,0 +1,27 @@
+#one{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+}
+@media(max-width:300px) {
+    #one{
+        background-color: chocolate;
+    }
+   
+}
+@media(min-width:300px) and (max-width:400px){
+    #one{
+        background-color: blue;
+    }
+}
+    
+@media(min-width:400px) and (max-width:600px){
+    #one{
+        background-color: chartreuse;
+    }
+}
+@media(min-width:600px){
+    #one{
+        background-color: darkkhaki;
+    }
+}

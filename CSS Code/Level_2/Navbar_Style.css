@@ -1,0 +1,63 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+a{
+    color: azure;
+}
+header{
+    background-color: black;
+    height: 48px;
+    
+
+}
+#logo{
+    color: chocolate;
+    font-size: 25px;}
+button{
+    background-color: chocolate;
+    color: azure;
+}
+a{
+    margin-right: 200px;
+}
+#div1{
+    width: 200px;
+    height: 100px;
+    background-color: darkcyan;
+    margin: 10px;
+    border: 2px dashed;
+    opacity: 0.8;
+    display: inline-block;
+    
+}
+#div2{
+    width: 200px;
+    height: 100px;
+    background-color:darkgoldenrod;
+    margin: 10px;
+    border: 2px dashed;
+    opacity: 0.8;
+    display: inline-block;
+}
+#div3{
+    width: 200px;
+    height: 100px;
+    background-color:darkkhaki;
+    margin: 10px;
+    border: 2px dashed;
+    opacity: 0.8;
+    display: inline-block;
+    
+
+}
+footer{
+    background-color: black;
+    color: azure;
+    text-align: center;
+
+}
+#content{
+    height: 720px;
+}

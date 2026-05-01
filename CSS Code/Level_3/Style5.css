@@ -1,0 +1,10 @@
+#dogo{
+    height:400px;
+    width:500px;
+    background-image: url("dogo.jpg");
+    background-size:cover;
+    position: fixed;
+    right: 20px;
+    bottom: 10px;
+
+}
