@@ -1,0 +1,10 @@
+.para{
+    background-color: aqua;
+    color: rgb(245, 53, 10);
+}
+
+.box{
+    background-color: brown;
+    color: aliceblue;
+    font-family: 'Courier New', Courier, monospace;
+}
